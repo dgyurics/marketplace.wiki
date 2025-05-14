@@ -5,7 +5,6 @@
 ```bash
 sudo apt update
 sudo apt upgrade -y
-sudo apt install nginx
 ```
 
 2. Configure Firewall
