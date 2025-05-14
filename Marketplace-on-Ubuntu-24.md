@@ -36,9 +36,16 @@ sudo apt update
 # Install PostgreSQL 16
 sudo apt install postgresql-16 -y
 
-# Replace default config with production ready config
+# Replace default database config with a production ready config
 curl -sL https://raw.githubusercontent.com/dgyurics/marketplace/main/db/config/postgresql.conf | sudo tee /etc/postgresql/16/main/postgresql.conf > /dev/null
 
 # Restart PostgreSQL
 sudo systemctl restart postgresql
+```
+
+4. Initialize the Marketplace Database
+```bash
+curl -sL https://raw.githubusercontent.com/dgyurics/marketplace/main/db/config/init.sh
+chmod +x init.sh
+./init.sh
 ```
