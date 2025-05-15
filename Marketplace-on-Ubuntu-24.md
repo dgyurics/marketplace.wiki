@@ -45,7 +45,7 @@ sudo systemctl restart postgresql
 
 4. Initialize the Marketplace Database
 ```bash
-curl -sL https://raw.githubusercontent.com/dgyurics/marketplace/main/db/config/init.sh
+curl -sL https://raw.githubusercontent.com/dgyurics/marketplace/main/db/config/init.sh -o init.sh
 chmod +x init.sh
 ./init.sh
 ```
